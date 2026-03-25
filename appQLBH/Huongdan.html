@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hướng dẫn sử dụng - Quản lý Bán hàng Nông dược</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #27ae60; padding-bottom: 10px; }
+        h2 { color: #27ae60; margin-top: 25px; }
+        .feature-box { background: #f9f9f9; border-left: 5px solid #27ae60; padding: 15px; margin: 10px 0; }
+        code { background: #eee; padding: 2px 5px; border-radius: 3px; font-weight: bold; }
+        .note { font-style: italic; color: #7f8c8d; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+
+    <h1>Hệ thống Quản lý Cửa hàng Thuốc Nông dược</h1>
+
+    <h2>1. Đăng nhập hệ thống</h2>
+    <div class="feature-box">
+        <ul>
+            <li>Sử dụng <code>Tên đăng nhập</code> và <code>Mật khẩu</code> đã được cấp để truy cập.</li>
+            <li>Hệ thống sử dụng bảo mật mã hóa BCrypt để bảo vệ thông tin tài khoản của bạn.</li>
+            <li>Phím tắt: Nhấn <code>Enter</code> tại ô mật khẩu để đăng nhập nhanh.</li>
+        </ul>
+    </div>
+
+    <h2>2. Quản lý Danh mục Sản phẩm</h2>
+    <p>Áp dụng cho các chức năng: Loại sản phẩm, Hãng sản xuất, và Sản phẩm.</p>
+    <ul>
+        <li><strong>Thêm mới:</strong> Nhấn nút <code>Thêm</code>, nhập đầy đủ thông tin (các ô dấu * là bắt buộc) và nhấn <code>Lưu</code>.</li>
+        <li><strong>Xử lý hình ảnh:</strong> Trong form Sản phẩm, bạn có thể <code>Xoay ảnh</code>, <code>Phóng to/Thu nhỏ</code> và nhấn <code>✓</code> để lưu kích thước hiển thị mong muốn.</li>
+        <li><strong>Nhập/Xuất Excel:</strong> Hỗ trợ đồng bộ dữ liệu nhanh từ các tập tin .xls hoặc .xlsx.</li>
+    </ul>
+
+    <h2>3. Nghiệp vụ Hóa đơn (Bán hàng)</h2>
+    <div class="feature-box">
+        <strong>Quy trình lập hóa đơn:</strong>
+        <ol>
+            <li>Chọn <code>Lập hóa đơn mới</code> từ danh sách hóa đơn.</li>
+            <li>Chọn Nhân viên lập, Khách hàng và ghi chú (nếu có).</li>
+            <li>Tại phần chi tiết: Chọn sản phẩm, nhập số lượng và đơn giá, sau đó nhấn <code>Xác nhận bán</code> để đưa vào danh sách.</li>
+            <li>Nhấn <code>Lưu hóa đơn</code> để hoàn tất giao dịch.</li>
+        </ol>
+    </div>
+
+    <h2>4. Báo cáo & Thống kê</h2>
+    <table>
+        <tr>
+            <th>Chức năng</th>
+            <th>Mô tả nội dung</th>
+        </tr>
+        <tr>
+            <td>Thống kê Sản phẩm</td>
+            <td>Hiển thị danh sách tồn kho, phân loại theo hãng và loại thuốc nông dược.</td>
+        </tr>
+        <tr>
+            <td>Thống kê Doanh thu</td>
+            <td>Tổng hợp giá trị các hóa đơn đã bán theo thời gian.</td>
+        </tr>
+        <tr>
+            <td>In Hóa đơn</td>
+            <td>Xuất file báo cáo (RDLC) để in ấn hoặc lưu trữ PDF cho khách hàng.</td>
+        </tr>
+    </table>
+
+    <h2>5. Quản lý Nhân viên & Phân quyền</h2>
+    <ul>
+        <li><strong>Quyền Quản lý:</strong> Có quyền truy cập tất cả các chức năng hệ thống.</li>
+        <li><strong>Quyền Nhân viên:</strong> Chỉ được phép quản lý Khách hàng, lập Hóa đơn và xem báo cáo. Các chức năng cấu hình danh mục và quản trị nhân sự sẽ bị khóa.</li>
+    </ul>
+
+    <hr>
+    <p style="text-align: center;">© 2026 FIT</p>
+
+</body>
+</html>
